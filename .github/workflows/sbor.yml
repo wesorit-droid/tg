@@ -1,0 +1,44 @@
+name: Обновить кнопки
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: stranica
+  cancel-in-progress: false
+jobs:
+  sbor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.vykladka.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Собрать и проверить из России
+        env:
+          SITE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: node sbor.mjs
+      # Раз в сутки сохраняем список: без записей GitHub через 60 дней отключает
+      # расписание. История каждый раз из одной записи, от имени робота.
+      - name: Сохранить список
+        run: |
+          B="41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$(git log -1 --format=%ae)" != "$B" ] || [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt 80000 ]; then
+            git config user.name "github-actions[bot]"; git config user.email "$B"
+            git checkout -q --orphan chisto
+            git add README.md proxies.json sbor.mjs shablon.html .github
+            git commit -qm "Страница «Подключить Telegram»"
+            git push -qf origin HEAD:main || echo "::warning::список не сохранился"
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: vykladka
+        uses: actions/deploy-pages@v5

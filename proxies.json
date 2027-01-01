@@ -1,0 +1,95 @@
+{
+ "at": 1798847576498,
+ "list": [
+  {
+   "host": "download.antenna-mzt.live",
+   "port": 443,
+   "secret": "ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798302734349
+  },
+  {
+   "host": "mkima.davay.click",
+   "port": 443,
+   "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798134614407
+  },
+  {
+   "host": "moss.ashwren.xyz",
+   "port": 443,
+   "secret": "ee9c38052c4750fa1cf98a9391caf3eb2462726f777365722e79616e6465782e7275",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798356307001
+  },
+  {
+   "host": "cdn.turboass.live",
+   "port": 443,
+   "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798513432724
+  },
+  {
+   "host": "connect.lero.one",
+   "port": 443,
+   "secret": "ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798239873745
+  },
+  {
+   "host": "vseti.cfd",
+   "port": 443,
+   "secret": "ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798446627598
+  },
+  {
+   "host": "media.rabotaet.online",
+   "port": 443,
+   "secret": "ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798825002736
+  },
+  {
+   "host": "max.donttouchmeon.com",
+   "port": 2053,
+   "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
+   "ru": [
+    6,
+    8
+   ],
+   "from": 1798513432724
+  },
+  {
+   "host": "mist.tarvenlogic.com",
+   "port": 443,
+   "secret": "ee3d8ba8401e491a8776436118cc34bee86d6973742e74617276656e6c6f6769632e636f6d",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798002227548
+  }
+ ]
+}
